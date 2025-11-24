@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Teks Gradasi dengan CSS</title>
+  <style>
+    h1 {
+      font-size: 60px;
+      font-weight: bold;
+      background: linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet);
+      -webkit-background-clip: text; /* agar gradasi menempel di teks */
+      -webkit-text-fill-color: transparent; /* membuat isi teks transparan sehingga gradasi terlihat */
+    }
+
+    p {
+      font-size: 30px;
+      background: linear-gradient(45deg, teal, purple);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body>
+  <h1>Teks Gradasi Pelangi</h1>
+  <p>Teks ini gradasi teal → purple</p>
+</body>
+</html>

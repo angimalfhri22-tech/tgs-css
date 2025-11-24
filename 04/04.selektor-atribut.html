@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Contoh Selektor Atribut</title>
+  <style>
+    /* Selektor atribut: hanya untuk input dengan type="text" */
+    input[type=text] {
+      background: none;
+      color: cyan;
+      padding: 10px;
+      border: 1px solid cyan;
+      border-radius: 5px;
+    }
+
+    /* Biar kelihatan bedanya, kita styling input password juga */
+    input[type=password] {
+      background: none;
+      color: magenta;
+      padding: 10px;
+      border: 1px solid magenta;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Form Input</h2>
+
+  <input type="text" placeholder="ketik sesuatu..." /><br><br>
+  <input type="password" placeholder="masukkan password..." />
+</body>
+</html>
